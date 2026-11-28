@@ -10,7 +10,7 @@
 
 ---
 
-## 👋 Sobre Mim
+## Sobre Mim
 
 Analista de Suporte com experiência em **suporte técnico**, **infraestrutura**, **troubleshooting** e **atendimento a usuários**. Atuo com **Windows**, **Linux**, **redes**, **Service Desk**, **GLPI** e conceitos de **ITIL**, buscando sempre melhorar processos e automatizar tarefas do dia a dia.
 
@@ -22,7 +22,7 @@ Atualmente, estou expandindo meus conhecimentos em desenvolvimento e construindo
 
 ---
 
-## 🛠️ Skills
+## Skills
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,windows,linux,git,github,vscode" alt="IT Support and Infrastructure" />
@@ -38,7 +38,7 @@ Atualmente, estou expandindo meus conhecimentos em desenvolvimento e construindo
 
 ---
 
-## 🌱 Estudando Atualmente
+## Estudando Atualmente
 
 - **JavaScript**, DOM, Arrays, Objects, Functions e Logic
 - **Node.js**, APIs e desenvolvimento back-end
@@ -48,7 +48,7 @@ Atualmente, estou expandindo meus conhecimentos em desenvolvimento e construindo
 
 ---
 
-## 💼 Experiência
+## Experiência
 
 **Técnico de Suporte N1** — *(2025 – 2026)*  
 **Auxiliar de TI** — *(2025)*  
@@ -56,7 +56,7 @@ Atualmente, estou expandindo meus conhecimentos em desenvolvimento e construindo
 
 ---
 
-## 🚀 Projeto em Destaque
+## Projeto em Destaque
 
 ### Project-Helpdesk
 
